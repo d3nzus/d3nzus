@@ -29,8 +29,8 @@ I build web and software tools that are easy, convenient, and fun to use. I care
     </td>
     <td width="33%" valign="top">
       <h4>Framyr</h4>
-      <sub>Rust · DSL Interpreter</sub>
-      <p>A scripting language that builds HTML from GUI components, with a REPL and HTML output.</p>
+      <sub>Rust · GUI Engine DSL</sub>
+      <p>An imperative DSL that builds HTML from GUI components. Built in Rust.</p>
       <a href="https://github.com/Romyr05/cmsc124-Interpreter">Source →</a>
     </td>
   </tr>
